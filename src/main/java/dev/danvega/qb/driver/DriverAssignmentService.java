@@ -32,7 +32,7 @@ public class DriverAssignmentService {
         // new RetryTemplate() :: Implicitly uses RetryPolicy.withDefaults()
         // retryTemplate = new RetryTemplate();
         RetryPolicy retryPolicy = RetryPolicy.builder()
-                .maxAttempts(10)
+                .maxRetries(10)
                 .delay(Duration.ofMillis(2000))
                 .multiplier(1.5)
                 .maxDelay(Duration.ofMillis(10000))

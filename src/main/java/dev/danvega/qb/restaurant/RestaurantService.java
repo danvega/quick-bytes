@@ -30,7 +30,7 @@ public class RestaurantService {
      * - backoff: Start with 1 second, multiply by 2 (exponential backoff)
      */
     @Retryable(
-            maxAttempts = 4,
+            maxRetries = 4,
             includes = RestaurantApiException.class,
             delay = 1000, // 1-second delay
             multiplier = 2 // double the delay for each retry attempt
